@@ -1,0 +1,2 @@
+model,dataset,n_atoms,ef_alpha_eV,ef_beta_eV,n_mos,n_electrons,xyz_error_A,molden_sha256,check_atom,TDOS,atom_pz,atom_total,p_total
+Graphitic-N,N_graphitic,512,-3.872508,-3.872508,2664,2064.0000002,4.800228113992218e-07,2ca546818099681d500f2b5326bf20ab749bd98fabf092798c27eed4e70078f9,1,1.6291055907734842e-06,1.9757603910043352e-05,9.63702081095617e-06,1.3231462526608993e-06

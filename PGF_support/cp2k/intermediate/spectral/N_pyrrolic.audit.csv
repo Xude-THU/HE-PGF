@@ -1,0 +1,2 @@
+model,dataset,n_atoms,ef_alpha_eV,ef_beta_eV,n_mos,n_electrons,xyz_error_A,molden_sha256,check_atom,TDOS,atom_pz,atom_total,p_total
+Pyrrolic-N,N_pyrrolic,496,-4.957688,-4.957688,2600,1999.9999999000001,5.301137260962812e-07,11d46967df5a006d9d49cbc6b960a93f2cef717a3dff55bec7e47340938d7225,1,1.6989376519000998e-06,2.0330436908850827e-05,1.0035019551170071e-05,8.441839131878877e-07

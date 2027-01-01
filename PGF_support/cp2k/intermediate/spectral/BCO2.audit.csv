@@ -1,0 +1,2 @@
+model,dataset,n_atoms,ef_alpha_eV,ef_beta_eV,n_mos,n_electrons,xyz_error_A,molden_sha256,check_atom,TDOS,atom_pz,atom_total,p_total
+(C-B-O)2,BCO2,480,-4.909242,-4.909242,2568,1967.9999996,5.404049809367074e-07,84823822c91a4ef88602ffb9e5fd8fecab8de6d6f341737a6947b25a95a8d01e,1,2.0957694174546753e-06,2.0406960134718968e-05,1.1298072788395953e-05,9.788920725579913e-07

@@ -1,0 +1,2 @@
+model,dataset,n_atoms,ef_alpha_eV,ef_beta_eV,n_mos,n_electrons,xyz_error_A,molden_sha256,check_atom,TDOS,atom_pz,atom_total,p_total
+(C-P=O)3,PC4O,512,-5.674957,-5.674957,2696,2096.0000006,4.991983945311005e-07,09ac22ae6c5aedbdecac7aa527ed61f722553b7506541ff11b929f79c987b0fd,1,1.7655290111141125e-06,1.9576737837713555e-05,9.677097930856266e-06,1.0279850389807003e-06

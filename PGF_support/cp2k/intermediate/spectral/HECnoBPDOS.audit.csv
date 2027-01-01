@@ -1,0 +1,2 @@
+model,dataset,n_atoms,ef_alpha_eV,ef_beta_eV,n_mos,n_electrons,xyz_error_A,molden_sha256,check_atom,TDOS,atom_pz,atom_total,p_total
+HE_PGF_noB,HECnoBPDOS,462,-4.643962,-4.643962,2469,1869.0000001,5.408914853545018e-07,1342e45a1d30d91b4fd177e9486782ea33a8dc2dc12042b03fd1f88b08e212ce,344,1.306042855826676e-06,2.0318526030775407e-05,1.0022930648637882e-05,5.874424673336797e-07

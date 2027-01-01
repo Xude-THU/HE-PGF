@@ -1,0 +1,2 @@
+model,dataset,n_atoms,ef_alpha_eV,ef_beta_eV,n_mos,n_electrons,xyz_error_A,molden_sha256,check_atom,TDOS,atom_pz,atom_total,p_total
+(Oxidized-N)1,N_pyridinicO,512,-5.108944,-5.108944,2696,2096.0000005,5.250058945369979e-07,b4833e6f72d4d5ce1b9f3fe508645d0be121d9f7ab5ff223cbab8580a9360d00,1,1.92635394800865e-06,1.979064736936639e-05,1.116030336714176e-05,7.264253244569731e-07

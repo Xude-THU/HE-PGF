@@ -1,0 +1,2 @@
+model,dataset,n_atoms,ef_alpha_eV,ef_beta_eV,n_mos,n_electrons,xyz_error_A,molden_sha256,check_atom,TDOS,atom_pz,atom_total,p_total
+(Oxidized-N)2,N_2vacancyO,496,-4.224724,-4.224724,2632,2031.9999998,5.106310822627592e-07,746c9cb628d0a5305d47733218c6d5dfddf6ec18d718821823ffe04f22a95c74,1,2.03847150297344e-06,1.9970931930056403e-05,1.2016592001250608e-05,5.891397152597571e-07

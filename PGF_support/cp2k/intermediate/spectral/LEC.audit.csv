@@ -1,0 +1,2 @@
+model,dataset,n_atoms,ef_alpha_eV,ef_beta_eV,n_mos,n_electrons,xyz_error_A,molden_sha256,check_atom,TDOS,atom_pz,atom_total,p_total
+LE_PGF,LEC,471,-4.668313,-4.668313,2394,1794.0,5.450487246337327e-07,e41abc2da57a061877517e56df8e05dc1f11dbdc1b151abe162df6655423ce09,344,1.1355487214473503e-06,2.6171952845047307e-05,1.2844140236277187e-05,4.2524500286596186e-07

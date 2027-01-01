@@ -1,0 +1,2 @@
+model,dataset,n_atoms,ef_alpha_eV,ef_beta_eV,n_mos,n_electrons,xyz_error_A,molden_sha256,check_atom,TDOS,atom_pz,atom_total,p_total
+(C-SOx-C)2,SC2O,496,-4.915819,-4.915819,2648,2047.9999997999998,5.272484611030653e-07,671191bedb00d7db4b9f1daf6836abd6bea13ed8e8adf5396aec0c4a42f27951,1,1.8089549404202592e-06,1.832025139148768e-05,9.573540287797711e-06,6.232606862504168e-07

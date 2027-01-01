@@ -1,0 +1,2 @@
+model,dataset,n_atoms,ef_alpha_eV,ef_beta_eV,n_mos,n_electrons,xyz_error_A,molden_sha256,check_atom,TDOS,atom_pz,atom_total,p_total
+C-SW,C_stone_wales,512,-4.530613,-4.530613,2648,2048.0,4.766586891780664e-07,54849c7e1fda972feb4ba800ff820ca6765e3d116f5bf561119ba1b50d61bd0f,1,1.555698345323824e-06,2.540730289348084e-05,1.189560296927372e-05,8.36949006426589e-07

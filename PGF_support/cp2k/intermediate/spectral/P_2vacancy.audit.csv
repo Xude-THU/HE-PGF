@@ -1,0 +1,2 @@
+model,dataset,n_atoms,ef_alpha_eV,ef_beta_eV,n_mos,n_electrons,xyz_error_A,molden_sha256,check_atom,TDOS,atom_pz,atom_total,p_total
+(C-P=O)2,P_2vacancy,496,-5.456418,-5.456418,2632,2032.0000006,4.82298598448052e-07,d6be44d52aadfe693433feb5ff3e7c09047d8ed96177505ce38d82c8e9490679,1,1.6932852804896178e-06,1.7873239200536423e-05,1.0663943741223528e-05,9.429991891217269e-07

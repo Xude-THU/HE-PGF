@@ -1,0 +1,2 @@
+# Preserve the reference bytes used by PGF_support/verify.py on all platforms.
+PGF_support/** -text

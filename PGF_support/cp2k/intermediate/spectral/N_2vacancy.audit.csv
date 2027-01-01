@@ -1,0 +1,2 @@
+model,dataset,n_atoms,ef_alpha_eV,ef_beta_eV,n_mos,n_electrons,xyz_error_A,molden_sha256,check_atom,TDOS,atom_pz,atom_total,p_total
+(Pyridinic-N)2,N_2vacancy,480,-4.856408,-4.856408,2536,1936.0,5.238960770757868e-07,a184531714e3924f9460517630e7eaa28a45da4ea27b79e5f6d9e94cac972f93,1,1.7598170255280686e-06,1.9538292744032095e-05,1.103443545604647e-05,8.635239329693407e-07
