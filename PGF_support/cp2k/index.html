@@ -1,0 +1,46 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+    <style>
+    *{box-sizing:border-box}body{background:#f3f6f7;color:#172f41;font:15px/1.65 "Segoe UI",sans-serif;margin:0}
+    main{max-width:1100px;margin:auto;padding:34px 24px}header{border-top:5px solid #167875;padding:23px 0}
+    strong{font-size:12px;letter-spacing:2px;color:#14716e}h1{margin:7px 0 6px;line-height:1.3;font-size:clamp(25px,4vw,34px)}
+    p,footer{margin:3px 0;color:#465c6c}article{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px}
+    section{background:white;padding:15px 20px 12px;border:1px solid #dde5ea;border-radius:9px}
+    i{color:#14716e;margin-right:10px;font-size:14px;font-style:normal;font-variant-numeric:tabular-nums}
+    h2{margin:1px 0 12px;font-size:18px}a{display:grid;grid-template-columns:1fr auto;gap:1px 8px;text-decoration:none;border-top:1px solid #ecf0f3;padding:9px 1px}
+    span{font-weight:600;color:#185988;overflow-wrap:anywhere}a:hover span,a:focus span{text-decoration:underline}
+    a:hover{background:#f3f9fa}small{grid-column:1;color:#526878;font-size:13px}b{grid-column:2;grid-row:1/3;margin:auto;color:#167875}
+    footer{margin:18px 0;font-size:13px}@media(max-width:760px){article{grid-template-columns:1fr}main{padding:20px 15px}}
+    </style><title>CP2K calculations and site descriptors</title>
+<main><header><strong>PGF / H ADSORPTION</strong><h1>CP2K calculations and site descriptors</h1><p>34 clean substrates · 3,657 atoms · 58 candidate descriptors · 31 model inputs</p></header>
+<article>
+<section><h2><i>01</i>Getting started</h2>
+<a href="README.md"><span>Reproduction guide</span><small>Run from the supplied intermediates or from the original wavefunctions.</small><b aria-hidden="true">↗</b></a>
+<a href="single_point.inp"><span>Single-point template · HE_PGF_C060</span><small>CP2K energy input for H adsorbed at carbon site 60.</small><b aria-hidden="true">↗</b></a>
+<a href="requirements.txt"><span>Python dependencies</span><small>Install the listed packages before running run_descriptors.bat.</small><b aria-hidden="true">↗</b></a>
+<a href="descriptors.csv"><span>Descriptor dictionary</span><small>Definitions, units, candidate order and final model order.</small><b aria-hidden="true">↗</b></a>
+</section>
+<section><h2><i>02</i>Calculation scripts</h2>
+<a href="extract.py"><span>Extract descriptors</span><small>Generate the columns corresponding to the three Excel workbooks.</small><b aria-hidden="true">↗</b></a>
+<a href="local_features.py"><span>Local structure and charges</span><small>Periodic distances, chemical environments, atomic charges and spin.</small><b aria-hidden="true">↗</b></a>
+<a href="spectra.py"><span>Orbital projections</span><small>Compute SCPA weights from Molden files and check four curves against Multiwfn.</small><b aria-hidden="true">↗</b></a>
+<a href="compare.py"><span>Compare with Excel</span><small>Check descriptor values, column order and site identifiers.</small><b aria-hidden="true">↗</b></a>
+<a href="read_energy.py"><span>Read adsorption energies</span><small>Use the clean slab, H adsorption structure and H₂ reference outputs.</small><b aria-hidden="true">↗</b></a>
+</section>
+<section><h2><i>03</i>Workbook data</h2>
+<a href="results/Train.csv"><span>Training set · 236 records</span><small>31 descriptors used by the frozen model.</small><b aria-hidden="true">↗</b></a>
+<a href="results/Additional.csv"><span>Additional candidates · 236 records</span><small>27 other descriptors considered during screening.</small><b aria-hidden="true">↗</b></a>
+<a href="results/Test.csv"><span>Test set · 27 sites</span><small>Selected sites withheld from the fit.</small><b aria-hidden="true">↗</b></a>
+<a href="results/Known.csv"><span>Known controls · 2 sites</span><small>HE parent sites excluded from test scores.</small><b aria-hidden="true">↗</b></a>
+<a href="results/Sites.csv"><span>Screening set · 2,026 sites</span><small>ME-PGF, HE-PGF and three HE derivatives.</small><b aria-hidden="true">↗</b></a>
+<a href="results/Areas.csv"><span>Projected areas and site counts</span><small>Inputs for the mean H adsorption pseudocapacitance.</small><b aria-hidden="true">↗</b></a>
+</section>
+<section><h2><i>04</i>Atom mapping and checks</h2>
+<a href="results/comparison.csv"><span>Excel comparison</span><small>Columnwise checks for 77,393 descriptor values.</small><b aria-hidden="true">↗</b></a>
+<a href="results/all_atoms.csv"><span>All clean atoms</span><small>58 candidate descriptors for each of 3,657 atoms.</small><b aria-hidden="true">↗</b></a>
+<a href="results/image_map.csv"><span>Supercell mapping</span><small>16 translated images per atom in the small-slab series.</small><b aria-hidden="true">↗</b></a>
+<a href="results/spectral_checks.csv"><span>Multiwfn comparison</span><small>Peak-normalized DOS differences for all 34 substrates.</small><b aria-hidden="true">↗</b></a>
+<a href="systems.csv"><span>System identifiers</span><small>Source names, cell repetitions and reference atom numbers.</small><b aria-hidden="true">↗</b></a>
+<a href="source_index.csv"><span>Source file index</span><small>Original log names and SHA-256 digests for charge and orbital calculations.</small><b aria-hidden="true">↗</b></a>
+</section>
+</article>
+<footer>Extract the entire archive before opening the links. Recomputing orbital projections from scratch requires the original wavefunctions and Multiwfn.</footer></main></html>

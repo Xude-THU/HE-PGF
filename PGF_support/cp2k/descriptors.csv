@@ -1,59 +1,59 @@
-﻿Descriptor,类别,Unit,名称,来源,定义,物理含义,Definition,Candidate_order,Final_order
-hirshfeld_site_abs_spin,自旋,e,位点自旋绝对值,CP2K Hirshfeld,位点 α、β 电子布居差的绝对值,局域自旋极化强弱，方向已去除,Absolute site spin population difference (Hirshfeld),39,1
-sd_normalized_bond_length,几何,1,相对键长离散度,洁净 INP,各键长除以两端共价半径和，取总体标准差,越大表示周围键长越不均匀,SD of bond lengths normalized by summed covalent radii,28,2
-n_second_neighbors,几何,count,第二近邻数,洁净 INP,沿键走两步，去重并排除自身和一阶邻居,描述更外一层的连通性,Distinct second neighbors excluding self and first neighbors,33,3
-coordination_number,几何,count,配位数,洁净 INP,与中心直接成键的原子总数,区分欠配位和完整配位环境,Number of directly bonded neighbors,1,4
-total_occupied_center_eV,态密度,eV,占据态总能心,Molden 与 E_F,全轨道按占据数和投影权重加权平均 E−E_F,占据态整体在费米能级下的深度,Occupation-weighted total projected centroid relative to EF,46,5
-p_above_1eV,态密度,states,上方 p 态积分,Molden 与 E_F,"p 投影在 [0,1] eV 内的积分",近费米能级上方的 p 态权重,Integrated p PDOS from 0 to +1 eV,51,6
-pz_occupied_center_eV,态密度,eV,占据 pz 能心,Molden 与 E_F,以占据数和 pz 投影加权平均 E−E_F,面外投影占据态的平均位置,Occupation-weighted pz centroid relative to EF,58,7
-p_occupied_center_eV,态密度,eV,占据 p 能心,Molden 与 E_F,合并 px、py、pz，占据加权平均 E−E_F,所有 p 方向占据态的平均位置,Occupation-weighted p centroid relative to EF,52,8
-pz_below_1eV,态密度,states,下方 pz 态积分,Molden 与 E_F,"pz 投影在 [−1,0] eV 内的积分",费米能级下方的面外态权重,Integrated pz PDOS from −1 to 0 eV,56,9
-repeat_charge,电荷,e,位点静电势拟合电荷,CP2K REPEAT,读取 .resp 中的位点净电荷,描述周期静电势对应的局域极性,Site charge from periodic REPEAT fitting,25,10
-exp_MIC_F,组成,1,最近 F 邻近度,洁净 INP,取最近其他 F 的距离 d，计算 exp(−d/2 Å),越大说明 F 越近，无 F 时取零,"exp(−d/2 Å) to nearest F, zero if absent",22,11
-pz_above_1eV,态密度,states,上方 pz 态积分,Molden 与 E_F,"pz 投影在 [0,1] eV 内的积分",面外通道上方的可用态权重,Integrated pz PDOS from 0 to +1 eV,57,12
-pz_above_0p5eV,态密度,states,窄窗上方 pz 积分,Molden 与 E_F,"pz 投影在 [0,0.5] eV 内的积分",集中描述更靠近费米能级的态,Integrated pz PDOS from 0 to +0.5 eV,55,13
-total_below_1eV,态密度,states,下方全轨道积分,Molden 与 E_F,"所有轨道投影在 [−1,0] eV 内积分",费米能级下方的局域总态权重,Integrated total PDOS from −1 to 0 eV,44,14
-hirshfeld_neighbor_mean_e,电荷,e,邻居平均分区电荷,CP2K Hirshfeld,直接成键邻居的净电荷均值,邻居整体偏富电子或缺电子,Mean Hirshfeld charge of bonded neighbors,35,15
-hirshfeld_neighbor_mean_abs_spin,自旋,e,邻居平均自旋幅度,CP2K Hirshfeld,各直接邻居自旋布居差先取绝对值再平均,保留方向相反的局域极化,Mean absolute Hirshfeld spin difference of bonded neighbors,40,16
-mean_normalized_bond_length,几何,1,平均相对键长,洁净 INP,各键长除以两端共价半径和后取均值,比较不同元素成键的相对伸长,Mean bond length normalized by summed covalent radii,27,17
-repeat_neighbor_mean_e,电荷,e,邻居平均拟合电荷,CP2K REPEAT,直接成键邻居的 REPEAT 净电荷均值,邻域静电环境的平均倾向,Mean REPEAT charge of bonded neighbors,37,18
-within_3A_F,组成,count,近邻 F 数,洁净 INP,统计 3 Å 以内其他 F 原子,局域氟富集程度,Other F atoms within 3 Å,16,19
-center_O,组成,0/1,中心为 O,洁净 INP,中心是 O 时取 1，其余为 0,区分氧顶位与其他吸附中心,Indicator for an O site,5,20
-exp_MIC_O,组成,1,最近 O 邻近度,洁净 INP,取最近其他 O 的距离 d，计算 exp(−d/2 Å),区分周围氧环境，无其他 O 时为零,"exp(−d/2 Å) to nearest other O, zero if absent",23,21
-center_B,组成,0/1,中心为 B,洁净 INP,中心是 B 时取 1，其余为 0,区分硼顶位与其他中心,Indicator for a B site,2,22
-within_3A_N,组成,count,近邻 N 数,洁净 INP,统计 3 Å 以内其他 N 原子,局域氮富集程度,Other N atoms within 3 Å,13,23
-center_S,组成,0/1,中心为 S,洁净 INP,中心是 S 时取 1，其余为 0,区分硫顶位与其他中心,Indicator for an S site,4,24
-mulliken_charge,电荷,e,位点布居电荷,CP2K Mulliken,读取位点 Mulliken 净电荷,按轨道布居划分的电子得失,Mulliken net charge at the site,26,25
-bonded_S,组成,count,直接成键 S 数,洁净 INP,一阶邻居中 S 原子的个数,识别直接含硫的连接环境,Directly bonded S atoms,10,26
-pz_DOS_EF_per_eV,态密度,states/eV,费米能级 pz 态密度,Molden 与 E_F,展宽后在 E−E_F=0 处读取 pz 投影,面外态在费米能级处的谱强度,Gaussian-broadened pz PDOS at EF,53,27
-pz_below_0p5eV,态密度,states,窄窗下方 pz 积分,Molden 与 E_F,"pz 投影在 [−0.5,0] eV 内积分",描述刚低于费米能级的面外态,Integrated pz PDOS from −0.5 to 0 eV,54,28
-within_3A_O,组成,count,近邻 O 数,洁净 INP,统计 3 Å 以内其他 O 原子,描述含氧邻域，计入环境氧,Other O atoms within 3 Å,17,29
-shortest_site_ring,几何,count,最短环大小,洁净 INP,经过中心的最短成键环原子数，无环记 0,辨别缺陷处的非六元环,"Size of shortest ring through the site, zero if absent",34,30
-hirshfeld_neighbor_sd_e,电荷,e,邻居电荷离散度,CP2K Hirshfeld,直接邻居净电荷取总体标准差,邻居之间的电子分布差异,Population SD of bonded-neighbor Hirshfeld charges,36,31
-center_N,组成,0/1,中心为 N,洁净 INP,中心为 N 记为 1，其他中心记为 0,区分吸附中心元素,Indicator for a N site,3,
-height_from_C_plane_A,几何,Å,面外高度,洁净 INP,位点 z 坐标与所有 C 的 z 中位数之差的绝对值,面外高度,Absolute height relative to median carbon z,6,
-bonded_B,组成,count,邻近 B 数,洁净 INP,与中心直接成键的 B 个数,位点周围的元素组成,Directly bonded B,7,
-bonded_N,组成,count,邻近 N 数,洁净 INP,与中心直接成键的 N 个数,位点周围的元素组成,Directly bonded N,8,
-bonded_P,组成,count,邻近 P 数,洁净 INP,与中心直接成键的 P 个数,位点周围的元素组成,Directly bonded P,9,
-bonded_O,组成,count,邻近 O 数,洁净 INP,与中心直接成键的 O 个数,位点周围的元素组成,Directly bonded O,11,
-within_3A_B,组成,count,邻近 B 数,洁净 INP,3 Å 内其他 B 原子数,位点周围的元素组成,"Other atoms within 3 Å of the site, element B",12,
-within_3A_P,组成,count,邻近 P 数,洁净 INP,3 Å 内其他 P 原子数,位点周围的元素组成,"Other atoms within 3 Å of the site, element P",14,
-within_3A_S,组成,count,邻近 S 数,洁净 INP,3 Å 内其他 S 原子数,位点周围的元素组成,"Other atoms within 3 Å of the site, element S",15,
-exp_MIC_B,组成,1,最近 B 邻近度,洁净 INP,最近其他 B 的距离 d 对应的 exp(−d/2 Å)，缺失取零,越大表示越接近,"exp(−d/2 Å) to the nearest other B, zero if absent",18,
-exp_MIC_N,组成,1,最近 N 邻近度,洁净 INP,最近其他 N 的距离 d 对应的 exp(−d/2 Å)，缺失取零,越大表示越接近,"exp(−d/2 Å) to the nearest other N, zero if absent",19,
-exp_MIC_P,组成,1,最近 P 邻近度,洁净 INP,最近其他 P 的距离 d 对应的 exp(−d/2 Å)，缺失取零,越大表示越接近,"exp(−d/2 Å) to the nearest other P, zero if absent",20,
-exp_MIC_S,组成,1,最近 S 邻近度,洁净 INP,最近其他 S 的距离 d 对应的 exp(−d/2 Å)，缺失取零,越大表示越接近,"exp(−d/2 Å) to the nearest other S, zero if absent",21,
-hirshfeld_charge,电荷,e,位点分区电荷,CP2K,中心原子的 Hirshfeld 净电荷,位点分区电荷,Site Hirshfeld charge,24,
-bond_angle_mean_deg,几何,deg,平均键角,洁净 INP,中心与每对直接邻居形成的键角均值,平均键角,Mean bond angle at the site,29,
-bond_angle_sd_deg,几何,deg,键角离散度,洁净 INP,中心与每对直接邻居形成的键角总体标准差,键角离散度,Population SD of bond angles,30,
-local_pyramidal_height_A,几何,Å,局部锥化高度,洁净 INP,中心到相邻原子拟合平面的距离，邻居少于三个时取零,局部锥化高度,"Distance to fitted neighbor plane, zero with fewer than three neighbors",31,
-mean_neighbor_coordination,几何,count,邻居平均配位数,洁净 INP,直接邻居的配位数平均值,邻居平均配位数,Mean coordination of bonded neighbors,32,
-repeat_neighbor_sd_e,电荷,e,邻居电荷离散度,CP2K,直接邻居 REPEAT 电荷的总体标准差,邻居电荷离散度,Population SD of REPEAT charges on bonded neighbors,38,
-total_DOS_EF_per_eV,态密度,states/eV,total 态密度,Molden 与 E_F,展宽后在费米能级处读取 total 投影,近费米能级的谱强度,total PDOS at the Fermi level,41,
-total_below_0p5eV,态密度,states,total 态积分,Molden 与 E_F,"total 投影在 [−0.5, 0] eV 内积分",费米能级附近的投影权重,"Integrated total PDOS over [−0.5, 0] eV",42,
-total_above_0p5eV,态密度,states,total 态积分,Molden 与 E_F,"total 投影在 [0, +0.5] eV 内积分",费米能级附近的投影权重,"Integrated total PDOS over [0, +0.5] eV",43,
-total_above_1eV,态密度,states,total 态积分,Molden 与 E_F,"total 投影在 [0, +1] eV 内积分",费米能级附近的投影权重,"Integrated total PDOS over [0, +1] eV",45,
-p_DOS_EF_per_eV,态密度,states/eV,p 态密度,Molden 与 E_F,展宽后在费米能级处读取 p 投影,近费米能级的谱强度,p PDOS at the Fermi level,47,
-p_below_0p5eV,态密度,states,p 态积分,Molden 与 E_F,"p 投影在 [−0.5, 0] eV 内积分",费米能级附近的投影权重,"Integrated p PDOS over [−0.5, 0] eV",48,
-p_above_0p5eV,态密度,states,p 态积分,Molden 与 E_F,"p 投影在 [0, +0.5] eV 内积分",费米能级附近的投影权重,"Integrated p PDOS over [0, +0.5] eV",49,
-p_below_1eV,态密度,states,p 态积分,Molden 与 E_F,"p 投影在 [−1, 0] eV 内积分",费米能级附近的投影权重,"Integrated p PDOS over [−1, 0] eV",50,
+﻿Descriptor,Category,Unit,Name,Source,Calculation,Physical meaning,Definition,Candidate_order,Final_order
+hirshfeld_site_abs_spin,Spin,e,Absolute site spin,CP2K Hirshfeld,Absolute difference between the alpha and beta populations at the site,Magnitude of local spin polarization,Absolute site spin population difference (Hirshfeld),39,1
+sd_normalized_bond_length,Geometry,1,Normalized bond length SD,Clean slab geometry,Population SD of bond lengths divided by the sum of the two covalent radii,Variation in relative bond lengths around the site,SD of bond lengths normalized by summed covalent radii,28,2
+n_second_neighbors,Geometry,count,Second neighbors,Clean slab geometry,"Count distinct atoms two bonds away, excluding the center and its direct neighbors",Connectivity beyond the first coordination shell,Distinct second neighbors excluding self and first neighbors,33,3
+coordination_number,Geometry,count,Coordination number,Clean slab geometry,Count all atoms directly bonded to the site,Local coordination of the adsorption center,Number of directly bonded neighbors,1,4
+total_occupied_center_eV,PDOS,eV,Total occupied centroid,Molden and CP2K Fermi levels,Weight E − EF by the orbital occupation and total projection,Mean energy of all occupied states at the site,Occupation-weighted total projected centroid relative to EF,46,5
+p_above_1eV,PDOS,states,p states above EF (1 eV),Molden and CP2K Fermi levels,"Integrate the p projection over [0, +1] eV relative to EF",Local p spectral weight just above the Fermi level,Integrated p PDOS from 0 to +1 eV,51,6
+pz_occupied_center_eV,PDOS,eV,pz occupied centroid,Molden and CP2K Fermi levels,Weight E − EF by the orbital occupation and pz projection,Mean energy of occupied out-of-plane p states,Occupation-weighted pz centroid relative to EF,58,7
+p_occupied_center_eV,PDOS,eV,p occupied centroid,Molden and CP2K Fermi levels,Weight E − EF by the orbital occupation and p projection,"Mean energy of occupied px, py and pz states",Occupation-weighted p centroid relative to EF,52,8
+pz_below_1eV,PDOS,states,pz states below EF (1 eV),Molden and CP2K Fermi levels,"Integrate the pz projection over [−1, 0] eV relative to EF",Local pz spectral weight just below the Fermi level,Integrated pz PDOS from −1 to 0 eV,56,9
+repeat_charge,Charge,e,REPEAT site charge,CP2K REPEAT,Read the fitted atomic charge from the REPEAT output,Local polarity from the periodic electrostatic potential,Site charge from periodic REPEAT fitting,25,10
+exp_MIC_F,Composition,1,Proximity to F,Clean slab geometry,"Compute exp[−d/(2 Å)] for the nearest other F atom, or zero if absent",Larger values indicate a closer F atom,"exp(−d/2 Å) to nearest F, zero if absent",22,11
+pz_above_1eV,PDOS,states,pz states above EF (1 eV),Molden and CP2K Fermi levels,"Integrate the pz projection over [0, +1] eV relative to EF",Local pz spectral weight just above the Fermi level,Integrated pz PDOS from 0 to +1 eV,57,12
+pz_above_0p5eV,PDOS,states,pz states above EF (0.5 eV),Molden and CP2K Fermi levels,"Integrate the pz projection over [0, +0.5] eV relative to EF",Local pz spectral weight just above the Fermi level,Integrated pz PDOS from 0 to +0.5 eV,55,13
+total_below_1eV,PDOS,states,Total states below EF (1 eV),Molden and CP2K Fermi levels,"Integrate the total projection over [−1, 0] eV relative to EF",Local total spectral weight just below the Fermi level,Integrated total PDOS from −1 to 0 eV,44,14
+hirshfeld_neighbor_mean_e,Charge,e,Hirshfeld neighbor mean,CP2K Hirshfeld,Mean Hirshfeld charge of directly bonded atoms,Average polarity of the first shell,Mean Hirshfeld charge of bonded neighbors,35,15
+hirshfeld_neighbor_mean_abs_spin,Spin,e,Mean absolute neighbor spin,CP2K Hirshfeld,Average the absolute alpha–beta population differences of bonded neighbors,Local polarization without cancellation between opposite spins,Mean absolute Hirshfeld spin difference of bonded neighbors,40,16
+mean_normalized_bond_length,Geometry,1,Mean normalized bond length,Clean slab geometry,Mean of bond lengths divided by the sum of the two covalent radii,Bond extension relative to atomic size,Mean bond length normalized by summed covalent radii,27,17
+repeat_neighbor_mean_e,Charge,e,REPEAT neighbor mean,CP2K REPEAT,Mean REPEAT charge of directly bonded atoms,Average polarity of the first shell,Mean REPEAT charge of bonded neighbors,37,18
+within_3A_F,Composition,count,F atoms within 3 Å,Clean slab geometry,Count other F atoms within 3 Å of the center,Local abundance of F,Other F atoms within 3 Å,16,19
+center_O,Composition,0/1,O site indicator,Clean slab geometry,"One if the central atom is O, otherwise zero",Chemical identity of the adsorption center,Indicator for an O site,5,20
+exp_MIC_O,Composition,1,Proximity to O,Clean slab geometry,"Compute exp[−d/(2 Å)] for the nearest other O atom, or zero if absent",Larger values indicate a closer O atom,"exp(−d/2 Å) to nearest other O, zero if absent",23,21
+center_B,Composition,0/1,B site indicator,Clean slab geometry,"One if the central atom is B, otherwise zero",Chemical identity of the adsorption center,Indicator for a B site,2,22
+within_3A_N,Composition,count,N atoms within 3 Å,Clean slab geometry,Count other N atoms within 3 Å of the center,Local abundance of N,Other N atoms within 3 Å,13,23
+center_S,Composition,0/1,S site indicator,Clean slab geometry,"One if the central atom is S, otherwise zero",Chemical identity of the adsorption center,Indicator for an S site,4,24
+mulliken_charge,Charge,e,Mulliken site charge,CP2K Mulliken,Read the net atomic charge from the final Mulliken analysis,Electron gain or loss based on orbital populations,Mulliken net charge at the site,26,25
+bonded_S,Composition,count,Bonded S atoms,Clean slab geometry,Count S atoms directly bonded to the center,Composition of the first coordination shell,Directly bonded S atoms,10,26
+pz_DOS_EF_per_eV,PDOS,states/eV,pz DOS at EF,Molden and CP2K Fermi levels,Evaluate the broadened pz projection at E − EF = 0,Local spectral weight at the Fermi level,Gaussian-broadened pz PDOS at EF,53,27
+pz_below_0p5eV,PDOS,states,pz states below EF (0.5 eV),Molden and CP2K Fermi levels,"Integrate the pz projection over [−0.5, 0] eV relative to EF",Local pz spectral weight just below the Fermi level,Integrated pz PDOS from −0.5 to 0 eV,54,28
+within_3A_O,Composition,count,O atoms within 3 Å,Clean slab geometry,Count other O atoms within 3 Å of the center,Local abundance of O,Other O atoms within 3 Å,17,29
+shortest_site_ring,Geometry,count,Smallest ring size,Clean slab geometry,"Count atoms in the shortest bonded cycle through the site, or zero if absent",Ring topology near defects,"Size of shortest ring through the site, zero if absent",34,30
+hirshfeld_neighbor_sd_e,Charge,e,Hirshfeld neighbor SD,CP2K Hirshfeld,Population SD of Hirshfeld charges of directly bonded atoms,Charge variation across the first shell,Population SD of bonded-neighbor Hirshfeld charges,36,31
+center_N,Composition,0/1,N site indicator,Clean slab geometry,"One if the central atom is N, otherwise zero",Chemical identity of the adsorption center,Indicator for an N site,3,
+height_from_C_plane_A,Geometry,Å,Height above or below the carbon plane,Clean slab geometry,Absolute difference between the site z coordinate and the median carbon z coordinate,Out-of-plane displacement,Absolute height relative to median carbon z,6,
+bonded_B,Composition,count,Bonded B atoms,Clean slab geometry,Count B atoms directly bonded to the center,Composition of the first coordination shell,Directly bonded B,7,
+bonded_N,Composition,count,Bonded N atoms,Clean slab geometry,Count N atoms directly bonded to the center,Composition of the first coordination shell,Directly bonded N,8,
+bonded_P,Composition,count,Bonded P atoms,Clean slab geometry,Count P atoms directly bonded to the center,Composition of the first coordination shell,Directly bonded P,9,
+bonded_O,Composition,count,Bonded O atoms,Clean slab geometry,Count O atoms directly bonded to the center,Composition of the first coordination shell,Directly bonded O,11,
+within_3A_B,Composition,count,B atoms within 3 Å,Clean slab geometry,Count other B atoms within 3 Å of the center,Local abundance of B,"Other atoms within 3 Å of the site, element B",12,
+within_3A_P,Composition,count,P atoms within 3 Å,Clean slab geometry,Count other P atoms within 3 Å of the center,Local abundance of P,"Other atoms within 3 Å of the site, element P",14,
+within_3A_S,Composition,count,S atoms within 3 Å,Clean slab geometry,Count other S atoms within 3 Å of the center,Local abundance of S,"Other atoms within 3 Å of the site, element S",15,
+exp_MIC_B,Composition,1,Proximity to B,Clean slab geometry,"Compute exp[−d/(2 Å)] for the nearest other B atom, or zero if absent",Larger values indicate a closer B atom,"exp(−d/2 Å) to the nearest other B, zero if absent",18,
+exp_MIC_N,Composition,1,Proximity to N,Clean slab geometry,"Compute exp[−d/(2 Å)] for the nearest other N atom, or zero if absent",Larger values indicate a closer N atom,"exp(−d/2 Å) to the nearest other N, zero if absent",19,
+exp_MIC_P,Composition,1,Proximity to P,Clean slab geometry,"Compute exp[−d/(2 Å)] for the nearest other P atom, or zero if absent",Larger values indicate a closer P atom,"exp(−d/2 Å) to the nearest other P, zero if absent",20,
+exp_MIC_S,Composition,1,Proximity to S,Clean slab geometry,"Compute exp[−d/(2 Å)] for the nearest other S atom, or zero if absent",Larger values indicate a closer S atom,"exp(−d/2 Å) to the nearest other S, zero if absent",21,
+hirshfeld_charge,Charge,e,Hirshfeld site charge,CP2K Hirshfeld,Read the net atomic charge from the final Hirshfeld analysis,Local charge from electron density partitioning,Site Hirshfeld charge,24,
+bond_angle_mean_deg,Geometry,deg,Mean bond angle,Clean slab geometry,Mean angle at the center over all pairs of bonded neighbors,Local bonding geometry,Mean bond angle at the site,29,
+bond_angle_sd_deg,Geometry,deg,Bond angle SD,Clean slab geometry,Population SD of angles between pairs of bonds at the center,Angular distortion,Population SD of bond angles,30,
+local_pyramidal_height_A,Geometry,Å,Pyramidal height,Clean slab geometry,"Distance to the fitted neighbor plane, set to zero for fewer than three neighbors",Local pyramidal distortion,"Distance to fitted neighbor plane, zero with fewer than three neighbors",31,
+mean_neighbor_coordination,Geometry,count,Mean neighbor coordination,Clean slab geometry,Average the coordination numbers of directly bonded neighbors,Connectivity in the first shell,Mean coordination of bonded neighbors,32,
+repeat_neighbor_sd_e,Charge,e,REPEAT neighbor SD,CP2K REPEAT,Population SD of REPEAT charges of directly bonded atoms,Charge variation across the first shell,Population SD of REPEAT charges on bonded neighbors,38,
+total_DOS_EF_per_eV,PDOS,states/eV,Total DOS at EF,Molden and CP2K Fermi levels,Evaluate the broadened total projection at E − EF = 0,Local spectral weight at the Fermi level,total PDOS at the Fermi level,41,
+total_below_0p5eV,PDOS,states,Total states below EF (0.5 eV),Molden and CP2K Fermi levels,"Integrate the total projection over [−0.5, 0] eV relative to EF",Local total spectral weight just below the Fermi level,"Integrated total PDOS over [−0.5, 0] eV",42,
+total_above_0p5eV,PDOS,states,Total states above EF (0.5 eV),Molden and CP2K Fermi levels,"Integrate the total projection over [0, +0.5] eV relative to EF",Local total spectral weight just above the Fermi level,"Integrated total PDOS over [0, +0.5] eV",43,
+total_above_1eV,PDOS,states,Total states above EF (1 eV),Molden and CP2K Fermi levels,"Integrate the total projection over [0, +1] eV relative to EF",Local total spectral weight just above the Fermi level,"Integrated total PDOS over [0, +1] eV",45,
+p_DOS_EF_per_eV,PDOS,states/eV,p DOS at EF,Molden and CP2K Fermi levels,Evaluate the broadened p projection at E − EF = 0,Local spectral weight at the Fermi level,p PDOS at the Fermi level,47,
+p_below_0p5eV,PDOS,states,p states below EF (0.5 eV),Molden and CP2K Fermi levels,"Integrate the p projection over [−0.5, 0] eV relative to EF",Local p spectral weight just below the Fermi level,"Integrated p PDOS over [−0.5, 0] eV",48,
+p_above_0p5eV,PDOS,states,p states above EF (0.5 eV),Molden and CP2K Fermi levels,"Integrate the p projection over [0, +0.5] eV relative to EF",Local p spectral weight just above the Fermi level,"Integrated p PDOS over [0, +0.5] eV",49,
+p_below_1eV,PDOS,states,p states below EF (1 eV),Molden and CP2K Fermi levels,"Integrate the p projection over [−1, 0] eV relative to EF",Local p spectral weight just below the Fermi level,"Integrated p PDOS over [−1, 0] eV",50,

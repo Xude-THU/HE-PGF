@@ -61,7 +61,18 @@ def original_charges(rec,paths):
     pbed, hec, large = paths
     if rec.repeat_xy>1:
         q = hec/"charge fluctuation"
-        return q/"hirshfeld原始数据"/(rec.Base+".out"), q/"repeat原始数据"/(rec.Base+".chg")
+        def charge_path(prefix, extension):
+            name = rec.Base + extension
+            preferred = q / prefix / name
+            if preferred.is_file():
+                return preferred
+            # Older archives have localized suffixes after each method name.
+            matches = [folder / name for folder in q.iterdir()
+                       if folder.name.lower().startswith(prefix) and (folder / name).is_file()]
+            if len(matches) != 1:
+                raise ValueError(f"Expected one {prefix} file for {name} under {q}")
+            return matches[0]
+        return charge_path("hirshfeld",".out"), charge_path("repeat",".chg")
     if rec.Base.startswith("HECno"):
         q = pbed/"qiaochu"
         return q/(rec.Base+"WF.out"),q/(rec.Base+"resp-RESP_CHARGES.resp")

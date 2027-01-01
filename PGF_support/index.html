@@ -1,0 +1,42 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+    <style>
+    *{box-sizing:border-box}body{background:#f3f6f7;color:#172f41;font:15px/1.65 "Segoe UI",sans-serif;margin:0}
+    main{max-width:1100px;margin:auto;padding:34px 24px}header{border-top:5px solid #167875;padding:23px 0}
+    strong{font-size:12px;letter-spacing:2px;color:#14716e}h1{margin:7px 0 6px;line-height:1.3;font-size:clamp(25px,4vw,34px)}
+    p,footer{margin:3px 0;color:#465c6c}article{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px}
+    section{background:white;padding:15px 20px 12px;border:1px solid #dde5ea;border-radius:9px}
+    i{color:#14716e;margin-right:10px;font-size:14px;font-style:normal;font-variant-numeric:tabular-nums}
+    h2{margin:1px 0 12px;font-size:18px}a{display:grid;grid-template-columns:1fr auto;gap:1px 8px;text-decoration:none;border-top:1px solid #ecf0f3;padding:9px 1px}
+    span{font-weight:600;color:#185988;overflow-wrap:anywhere}a:hover span,a:focus span{text-decoration:underline}
+    a:hover{background:#f3f9fa}small{grid-column:1;color:#526878;font-size:13px}b{grid-column:2;grid-row:1/3;margin:auto;color:#167875}
+    footer{margin:18px 0;font-size:13px}@media(max-width:760px){article{grid-template-columns:1fr}main{padding:20px 15px}}
+    </style><title>Hydrogen adsorption on doped graphene</title>
+<main><header><strong>PGF / H ADSORPTION</strong><h1>Hydrogen adsorption on doped graphene</h1><p>Explore the structures, DFT results, machine learning model and calculated H adsorption pseudocapacitance. Download the full repository to use the local links.</p></header>
+<article>
+<section><h2><i>01</i>Structures and DFT</h2>
+<a href="structure/structure_index.csv"><span>Structure index</span><small>34 clean slabs and 267 H adsorption configurations.</small><b aria-hidden="true">↗</b></a>
+<a href="structure/atom_index.csv"><span>Atom numbering</span><small>Map CP2K atom numbers to the element-grouped order in VASP files.</small><b aria-hidden="true">↗</b></a>
+<a href="cp2k/index.html"><span>CP2K and descriptor extraction</span><small>Single-point template, processing scripts and checks.</small><b aria-hidden="true">↗</b></a>
+<a href="model/machine_learning/reference/DFT_energies.csv"><span>DFT energy balance</span><small>Reference energies and signed free energies for 267 configurations.</small><b aria-hidden="true">↗</b></a>
+</section>
+<section><h2><i>02</i>Training and validation</h2>
+<a href="model/machine_learning/Training.xlsx"><span>Training workbook</span><small>236 configurations and 58 candidate descriptors.</small><b aria-hidden="true">↗</b></a>
+<a href="model/machine_learning/Validation.xlsx"><span>Validation workbook</span><small>Separate sheets for 27 test sites and two known controls.</small><b aria-hidden="true">↗</b></a>
+<a href="model/machine_learning/results/test_scores.csv"><span>Test metrics</span><small>Error statistics and R² by system.</small><b aria-hidden="true">↗</b></a>
+<a href="model/machine_learning/results/grouped_cv.png"><span>Leave-one-substrate-out validation</span><small>236 out-of-fold predictions.</small><b aria-hidden="true">↗</b></a>
+<a href="model/machine_learning/results/test_27.png"><span>Predictions versus DFT</span><small>Comparison at 27 selected sites.</small><b aria-hidden="true">↗</b></a>
+</section>
+<section><h2><i>03</i>Site screening and capacitance</h2>
+<a href="model/prediction/Prediction.xlsx"><span>Screening workbook</span><small>2,026 sites across five systems and their projected cell areas.</small><b aria-hidden="true">↗</b></a>
+<a href="model/prediction/results/distributions.png"><span>Signed ΔG distributions</span><small>Predicted energies at all eligible sites.</small><b aria-hidden="true">↗</b></a>
+<a href="model/prediction/results/CH_DFT_first.png"><span>Mean H adsorption pseudocapacitance</span><small>DFT values at 50 sites and model predictions at the remaining sites.</small><b aria-hidden="true">↗</b></a>
+<a href="model/prediction/results/CH_080.csv"><span>Comparison at 0.80 eV</span><small>DFT-priority and model-only estimates.</small><b aria-hidden="true">↗</b></a>
+</section>
+<section><h2><i>04</i>Methods and checks</h2>
+<a href="cp2k/README.md"><span>Descriptor extraction guide</span><small>Inputs, calculations and execution order.</small><b aria-hidden="true">↗</b></a>
+<a href="README.md"><span>Model guide</span><small>Regression, validation and capacitance equations.</small><b aria-hidden="true">↗</b></a>
+<a href="cp2k/results/comparison.csv"><span>Descriptor checks</span><small>Columnwise comparisons against all three workbooks.</small><b aria-hidden="true">↗</b></a>
+<a href="structure/02_multi_clean/GF.vasp"><span>Additional GF reference</span><small>448 carbon atoms, excluded from the 34-substrate model dataset.</small><b aria-hidden="true">↗</b></a>
+</section>
+</article>
+<footer>After installing the dependencies, run run_all.bat in this directory to reproduce the model. To regenerate descriptors, follow the separate instructions in cp2k.</footer></main></html>
